@@ -3967,5 +3967,23 @@
     "verified_at": "2026-10-23",
     "maintenance": "unknown",
     "verification_note": "Reviewed primary README, documented resource type, and canonical URL; no installation or professional validation performed."
+  },
+  {
+    "id": "orkas",
+    "name": "Orkas",
+    "type": "open-source-app",
+    "category": "productivity",
+    "description": "MIT-licensed desktop workspace for coordinating AI agents across project research, writing, and document tasks.",
+    "url": "https://github.com/Orkas-AI/Orkas",
+    "source": "official",
+    "compatibility": [],
+    "tags": [
+      "desktop",
+      "multi-agent",
+      "productivity"
+    ],
+    "verified_at": "2026-12-08",
+    "maintenance": "active",
+    "verification_note": "Checked the public README, license, and release metadata. No source installation was run."
   }
 ]
