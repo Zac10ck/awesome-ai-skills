@@ -114,7 +114,7 @@ This is an editorial starting set, not an objective ranking. Compatibility is on
 | [DevOps, Cloud & Infrastructure](#devops-cloud) | 8 |
 | [Cybersecurity](#cybersecurity) | 4 |
 | [Research & Knowledge](#research-knowledge) | 6 |
-| [Productivity & Personal Workflows](#productivity) | 3 |
+| [Productivity & Personal Workflows](#productivity) | 4 |
 | [Content & Creative Work](#content-creative) | 2 |
 | [Video, Motion & 3D](#video-generation) | 8 |
 | [Image Generation & Visual Media](#image-generation) | 6 |
@@ -289,6 +289,7 @@ Documents, scheduling, notes, communication, and workflow automation.
 |---|---|---|---|---|
 | n8n | open-source-app | Source-available workflow automation platform with integrations and AI workflow building blocks. | — | [Visit](https://github.com/n8n-io/n8n) |
 | Obsidian Help | documentation | Official documentation for the local-first note-taking and personal knowledge-management application. | Obsidian | [Visit](https://help.obsidian.md/) |
+| Orkas | open-source-app | MIT-licensed desktop workspace for coordinating AI agents across project research, writing, and document tasks. | — | [Visit](https://github.com/Orkas-AI/Orkas) |
 | Paperless-ngx | open-source-app | Community document-management system for indexing, searching, and organizing scanned documents. | — | [Visit](https://github.com/paperless-ngx/paperless-ngx) |
 
 [Back to directory ↑](#explore-the-directory)
