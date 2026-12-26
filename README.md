@@ -112,7 +112,7 @@ This is an editorial starting set, not an objective ranking. Compatibility is on
 | [Frontend & UI/UX](#frontend-design) | 9 |
 | [Software Engineering](#software-engineering) | 5 |
 | [DevOps, Cloud & Infrastructure](#devops-cloud) | 8 |
-| [Cybersecurity](#cybersecurity) | 4 |
+| [Cybersecurity](#cybersecurity) | 5 |
 | [Research & Knowledge](#research-knowledge) | 6 |
 | [Productivity & Personal Workflows](#productivity) | 3 |
 | [Content & Creative Work](#content-creative) | 2 |
@@ -255,6 +255,7 @@ Defensive security, secure development, auditing, and compliance resources.
 
 | Name | Type | Description | Compatibility | Link |
 |---|---|---|---|---|
+| Igotchu | skill-collection | Evidence-gated security, technical SEO, and production-readiness audit skill suite with local RAG and blind verification. | Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Windsurf, OpenCode, Devin | [Visit](https://github.com/abhijeeth12/igotchu) |
 | OSV-Scanner | ai-tool | Google's scanner for vulnerabilities in project dependencies using the Open Source Vulnerabilities database. | CLI, CI | [Visit](https://github.com/google/osv-scanner) |
 | OWASP Top 10 | guide | Widely used awareness document covering the most critical security risks to web applications. | — | [Visit](https://owasp.org/projects/top-ten) |
 | Semgrep | ai-tool | Static analysis platform for finding security and correctness issues with customizable rules. | CLI, CI | [Visit](https://github.com/semgrep/semgrep) |

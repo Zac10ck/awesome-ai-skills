@@ -3967,5 +3967,33 @@
     "verified_at": "2026-10-23",
     "maintenance": "unknown",
     "verification_note": "Reviewed primary README, documented resource type, and canonical URL; no installation or professional validation performed."
+  },
+  {
+    "id": "igotchu",
+    "name": "Igotchu",
+    "type": "skill-collection",
+    "category": "cybersecurity",
+    "description": "Evidence-gated security, technical SEO, and production-readiness audit skill suite with local RAG and blind verification.",
+    "url": "https://github.com/abhijeeth12/igotchu",
+    "source": "community",
+    "compatibility": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "Windsurf",
+      "OpenCode",
+      "Devin"
+    ],
+    "tags": [
+      "security-audit",
+      "seo-audit",
+      "production-readiness",
+      "code-review",
+      "sarif"
+    ],
+    "verified_at": "2026-12-26",
+    "maintenance": "active"
   }
 ]
